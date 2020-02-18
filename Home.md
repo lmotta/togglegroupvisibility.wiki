@@ -13,7 +13,7 @@
 <img src="https://github.com/lmotta/togglegroupvisibility/blob/master/doc/add_panel_menu.png" width="300" height="400"/><img src="https://github.com/lmotta/togglegroupvisibility/blob/master/doc/add_panel_icon.png"/>
   * Select a group.  
   \* The select group is the current group  in layers panel.  
-<img src="https://github.com/lmotta/togglegroupvisibility/blob/master/doc/select_group_panel.png" width="150" height="200"/><img src="https://github.com/lmotta/togglegroupvisibility/blob/master/doc/select_group_layer_panel.png" width="150" height="200"/>
+<img src="https://github.com/lmotta/togglegroupvisibility/blob/master/doc/select_group_panel.png" width="150" height="250"/>
 
 * **Plugin Panel:**  
   * Up: Change visibility to the above item(shortcut '<').
